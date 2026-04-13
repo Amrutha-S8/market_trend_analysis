@@ -1,0 +1,22 @@
+[
+  {
+    "category": "AI",
+    "trend": "RISING",
+    "confidence": 0.87
+  },
+  {
+    "category": "Cloud",
+    "trend": "RISING",
+    "confidence": 0.82
+  },
+  {
+    "category": "Crypto",
+    "trend": "DECLINING",
+    "confidence": 0.73
+  },
+  {
+    "category": "Web3",
+    "trend": "STABLE",
+    "confidence": 0.65
+  }
+]
